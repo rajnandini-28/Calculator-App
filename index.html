@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calculator App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2> Tools</h2>
+    <button onclick="show('si')">Interest</button>
+    <button onclick="show('bmi')">BMI</button>
+    <button onclick="show('cal')">Calories</button>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+    <!-- Interest -->
+    <div id="si" class="card active">
+        <h3> Simple Interest</h3>
+        <input id="p" placeholder="Principal">
+        <input id="r" placeholder="Rate (%)">
+        <input id="t" placeholder="Time (years)">
+        <button class="calc" onclick="si()">Calculate</button>
+        <div class="error" id="e1"></div>
+        <div class="result" id="r1"></div>
+    </div>
+
+    <!-- BMI -->
+    <div id="bmi" class="card">
+        <h3> BMI Calculator</h3>
+        <input id="h" placeholder="Height (cm)">
+        <input id="w" placeholder="Weight (kg)">
+        <button class="calc" onclick="bmi()">Calculate</button>
+        <div class="error" id="e2"></div>
+        <div class="result" id="r2"></div>
+    </div>
+
+    <!-- Calories -->
+    <div id="cal" class="card">
+        <h3> Calorie Calculator</h3>
+        <input id="age" placeholder="Age">
+        <input id="cw" placeholder="Weight (kg)">
+        <input id="ch" placeholder="Height (cm)">
+        <button class="calc" onclick="cal()">Calculate</button>
+        <div class="error" id="e3"></div>
+        <div class="result" id="r3"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
